@@ -1,6 +1,17 @@
 Welcome to the DronVision wiki!
 
+Repository for DronVision project, created as a result of Engineering Thesis. DronVisionis an information system created for visualisation of area searched by drones based on their geoposition and parametrers of camera mounted to their bottom, based on the algorithm invented during the work on the thesis.
+
+The system comprises 3 subsystems:
+
+DronTracker - mobile app for Android platform used for gathering drone's geoposition - mocking real drones during system presentation.
+
+DronServer - server side application written with use of JAVA EE responsible for communication with database and with client apps (DronTracker and DronVision),
+DronVision - Main client app, written on Android platform with main goal of visualisation of searched area. It is the main app created with thought of user and as such it has nice graphical interface and usability.
+
+
 This project was part of my Engineering Thesis, abstract of which you can see below. There is also a movie presenting working system at the bottom of this page ;)
+
 
 Topic: Algorithm for computation and visualization of searched area with implementation using OpenStreetMap system.
 
