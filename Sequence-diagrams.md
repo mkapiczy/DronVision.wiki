@@ -1,0 +1,5 @@
+[1. Sequence diagram - DronTracker - Alter position](https://github.com/mkapiczy/DronVision/blob/master/Dokumenty/Za%C5%82%C4%85czniki/11_Za%C5%82%C4%85cznik%20nr%2011%20-%20Diagram%20sekwencji%20-%20DronTracker%20-%20Zmiana%20po%C5%82o%C5%BCenia.pdf)
+
+[2. Sequence diagram - DronServer - New message from DronTracker](https://github.com/mkapiczy/DronVision/blob/master/Dokumenty/Za%C5%82%C4%85czniki/12_Za%C5%82%C4%85cznik%20nr%2012%20-%20Diagram%20sekwencji%20-%20DronServer%20-%20Nowa%20wiadomo%C5%9B%C4%87%20od%20DronTracker'a.pdf)
+
+[3. Sequence diagram - DronVision - New visualisation message from DronServer](https://github.com/mkapiczy/DronVision/blob/master/Dokumenty/Za%C5%82%C4%85czniki/13_Za%C5%82%C4%85cznik%20nr%2013%20-%20Diagram%20sekwencji%20%20-%20DronVision%20-%20Nowa%20wiadomo%C5%9B%C4%87%20wizualizuj%C4%85ca.pdf)
