@@ -1,1 +1,1 @@
-https://github.com/mkapiczy/DronVision/blob/master/Dokumenty/Za%C5%82%C4%85czniki/04_Za%C5%82%C4%85cznik%20nr%204%20-%20Diagram%20komponent%C3%B3w.pdf
+[Components Diagram](https://github.com/mkapiczy/DronVision/blob/master/Dokumenty/Za%C5%82%C4%85czniki/04_Za%C5%82%C4%85cznik%20nr%204%20-%20Diagram%20komponent%C3%B3w.pdf)
